@@ -261,7 +261,7 @@
 ![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=ashutosh229&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ## 📈 GitHub Activity Graph
-[![Ashutosh's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ashutosh229&theme=react-dark)](https://github.com/ashutosh229)
+[![Ashutosh's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashutosh229&theme=react-dark)](https://github.com/ashutosh229)
 
 ## 🏆 GitRoll Profile Badge
 <div align="center">
